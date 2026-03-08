@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width",initial-scale=1.0">
+  <title>Rythm of Life</title>
+  <link rel="stylesheet" type="text/css" href="style.css"
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@100;300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.3/css/fontawesome.min.css">
+</head>
+<body>
+  <section class="header">
+    <nav>
+      <a href="index.html"><img src="logo.jpg"></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+    <div class="text-box">
+      <h1>Best School to Learn Music</h1>
+      <p>The place where you can learn music with the assistence of skilled teachers and <br> branded Instruments provided by us.</p>
+      <a href="" class="hero-btn">Visit Us To know More</a>
+    </div>
+  </section>
+
+  <!------------Course------------->
+  <section class="course">
+    <h1>Courses We Offer</h1>
+    <p>We offer a wide range of courses which includes Piano, Volin, Guitar, Carntic Music, Flute, Veena, Trumpet, Sitar, Tabala, Drums, Jazz, Ukulele, Xylophone, Harp, Mandolin, Harmonica, Tuba, Bagpipe.</p>
+
+    <div class="row">
+      <div class="course-col">
+        <h3>Basic Level</h3>
+        <p>In this level you can learn all the basics of the particular instrument. After Completion of course certification will be provided.</p>
+      </div>
+      <div class="course-col">
+        <h3>Advanced Level</h3>
+        <p>In this level you can learn the advanced part of the instrument. After Completion of course certification will be provided.</p>
+      </div>
+
+  </section>
+
+  <!--------------Campus------------------->
+  <section class="campus">
+    <h1>Our Global Campus</h1>
+    <p>We have two Global campuses located at London and Paris.</p>
+
+    <div class="row">
+      <div class="campus-col">
+        <img src="campus.jpg">
+        <div class="layer">
+          <h3>LONDON</h3>
+      </div>
+    </div>
+    <div class="campus-col">
+      <img src="campus1.jpg.">
+      <div class="layer">
+        <h3>PARIS</h3>
+    </div>
+  </section>
+
+  <!--------------Facilities------------------->
+  <section class="facilities">
+    <h1>Our Facilities</h1>
+    <p>We offer most of the facilities for the students which includes library, Good rehersal facility, music technology lab.</p>
+
+    <div class="row">
+      <div class="facilities-col">
+        <img src="music.jpg">
+          <h3>Music Library</h3>
+          <p> Here you can find any type of book related to music and can study them.</p>
+    </div>
+    <div class="facilities-col">
+      <img src="music-rehersal.jpg">
+        <h3>Music Rehersal</h3>
+        <p>You can practise with your band and can improve yourself.</p>
+    </div>
+    <div class="facilities-col">
+      <img src="music-technology.jpg.">
+        <h3>Music Technology</h3>
+        <p>We have a wide range of Technology related to music , which you can learn easily and quickly.</p>
+    </div>
+  </section>
+
+<!-------------------testimonials-------------->
+<section class="testimonials">
+  <h1>Our student Testimonials</h1>
+  <p> Here are our Student Testimonials</p>
+    <div class="row">
+      <div class="testimonial-col">
+        <img src="testimonial.jpg">
+        <div>
+          <p>This is the best music school that I have never seen. The teachers here are so friendly and I have completed my course here. I definitely suggest you to join here for your successful path.</p>
+          <h3> Simon Maage</h3>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>  <!--for star rating-->
+          <i class="fa fa-star-o"></i>  <!--for empty star-->
+          </div>
+        </div>
+      <div class="testimonial-col">
+        <img src="testimonial1.jpg">
+        <div>
+          <p>I am glad to study here.I love how the instructor is really commited to bring out the best in me and making sure that we can achieve the objectives I have laid out. </p>
+          <h3> Natasha Kasim</h3>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>  <!--for star rating-->
+          <i class="fa fa-star-half-o"></i>  <!--for half empty filled-->
+          </div>
+        </div>
+      </div>
+
+  </section>
+
+
+<!-----------------contact us------------>
+<section class="contact">
+  <h1>Contact Us for More!</h1>
+  <a href="" class="hero-btn">CONTACT US</a>
+</section>
+
+<!-----------------Footer------------>
+<section class="footer">
+  <h4>About Us</h4>
+  <p>Our Institute has a successful history in music era. Our instructors are well experienced and they will guide our students in a <br> right and successful way. We have students from across the world and you can also see their fruitful testimonials.
+  All ages, instruments and skill levels are welcome, including beginners!</p>
+  <div class="icons">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-linkedin"></i>
+      <i class="fa fa-instagram"></i>
+  </div>
+</section>
+
+
+
+
+<!---------------JavaScript for Toggle Menu----------------->
+<script>
+  var navLinks=document.getElementById("navLinks");
+  function showMenu(){
+    navLinks.style.right="0";
+  }
+  function hideMenu(){
+    navLinks.style.right="-200px";
+  }
+
+
+
+</script>
+</body>
+</html>

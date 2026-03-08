@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width",initial-scale=1.0">
+  <title>Rythm of Life</title>
+  <link rel="stylesheet" type="text/css" href="style.css"
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@100;300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.3/css/fontawesome.min.css">
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><img src="logo.jpg"></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>Our Certificate & Online Programs for 2021</h1>
+
+  </section>
+
+
+  <!--------------------blog page content-------------->
+<section class="blog-content">
+  <div class="row">
+    <div class="blog-left">
+      <img src="certificate.jpg">
+      <h2>Our Certifications we offer for 2021</h2>
+      <p>Merit and Course completion certification will be awarded to the students after course completion.
+         This certificate is valid across the world and this certificate describes that you are certified student from
+          our Institute.</p>
+      <br>
+    <p>Choose an academic program, discover our exceptional faculty, or come hear one of more than 400 live concerts a year at our campus. </p>
+    <br>
+    <p>Students at these types of music schools graduate with a Bachelor of Arts or Bachelor of Science in Music, rather than a Bachelor of Music. Rather than spending 95%+ of your
+       time on music, you'll generally end up spending at most 50% of your time on music and 50% on other academic subjects.</p>
+       <br>
+       <p>Most top-ranked liberal arts colleges (and even some top-ranked universities) fall into this second category of music school. If you're a student who loves music but also wants
+       to get a good non-music education, schools with good music programs (rather than conservatories) are the way to go.</p>
+
+
+      <div class="comment-box">
+        <h3>Leave a comment</h3>
+        <form class="comment-form">
+          <input type="text" placeholder="Enter Name">
+          <input type="email" placeholder="Enter Email">
+          <textarea rows="5" placeholder="Write Your Comment">
+          </textarea>
+          <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+        </form>
+
+      </div>
+    </div>
+    <div class="blog-right">
+      <h3>Post Categories</h3>
+    <div>
+        <span>Keyboard Instrument</span>
+        <span>25</span>
+      </div>
+
+      <div>
+        <span>Music Box</span>
+        <span>22</span>
+      </div>
+
+
+      <div>
+        <span>Percussion Instrument</span>
+        <span>21</span>
+      </div>
+
+
+      <div>
+        <span>Stringed Instrument</span>
+        <span>30</span>
+      </div>
+
+
+
+      <div>
+        <span>Wood winds </span>
+        <span>25</span>
+      </div>
+
+
+
+      <div>
+        <span>Idiophone Instruments</span>
+        <span>35</span>
+      </div>
+
+
+      <div>
+        <span>Aerophone Instrument</span>
+        <span>28</span>
+      </div>
+
+    </div>
+
+  </div>
+</secton>
+
+
+
+<!-----------------Footer------------>
+<section class="footer">
+  <h4>About Us</h4>
+  <p>Our Institute has a successful history in music era. Our instructors are well experienced and they will guide our students in a <br> right and successful way. We have students from across the world and you can also see their fruitful testimonials.</p>
+  <div class="icons">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-linkedin"></i>
+      <i class="fa fa-instagram"></i>
+  </div>
+</section>
+
+
+
+
+<!---------------JavaScript for Toggle Menu----------------->
+<script>
+  var navLinks=document.getElementById("navLinks");
+  function showMenu(){
+    navLinks.style.right="0";
+  }
+  function hideMenu(){
+    navLinks.style.right="-200px";
+  }
+
+
+
+</script>
+</body>
+</html>

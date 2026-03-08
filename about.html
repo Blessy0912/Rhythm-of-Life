@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width",initial-scale=1.0">
+  <title>Rythm of Life</title>
+  <link rel="stylesheet" type="text/css" href="style.css"
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@100;300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.3/css/fontawesome.min.css">
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><img src="logo.jpg"></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1> About US</h1>
+
+  </section>
+
+
+  <!--------------------about us--------------->
+  <section class="about-us">
+
+    <div class="row">
+      <div class="about-col">
+        <h1>Best Music School</h1>
+        <p>An advanced, comprehensive 40-credit academic degree following the completion of a Bachelor of Music, focusing
+          on instrumental performance along with music theory, ear training, musicianship, music history, and more. >As much as it is true, music also needs 3 “P’s” – Passion, Practice, and Patience, along with an important element- ‘mentorship’, which nurtures the musical artistry in us.
+          Through our Institute you can become a part of our vibrant community of international faculty and students, while enjoying immersive and experiential learning through our highly interactive and media rich learning management system. Choose from a wide variety of courses to earn credits towards an undergraduate degree or to simply learn new skills.
+           You can start today!</p>
+           <a href="" class="hero-btn red-btn ">EXPLORE NOW</a>
+        </div>
+        <div class="about-col"></div>
+        <img src="about.jpg">
+      </div>
+    </section>
+
+
+
+<!-----------------Footer------------>
+<section class="footer">
+  <h4>About Us</h4>
+  <p>Our Institute has a successful history in music era. Our instructors are well experienced and they will guide our students in a <br> right and successful way. We have students from across the world and you can also see their fruitful testimonials.</p>
+  <div class="icons">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-linkedin"></i>
+      <i class="fa fa-instagram"></i>
+  </div>
+</section>
+
+
+
+
+<!---------------JavaScript for Toggle Menu----------------->
+<script>
+  var navLinks=document.getElementById("navLinks");
+  function showMenu(){
+    navLinks.style.right="0";
+  }
+  function hideMenu(){
+    navLinks.style.right="-200px";
+  }
+
+</script>
+</body>
+</html>

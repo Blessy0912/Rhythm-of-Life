@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width",initial-scale=1.0">
+  <title>Rythm of Life</title>
+  <link rel="stylesheet" type="text/css" href="style.css"
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@100;300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.3/css/fontawesome.min.css">
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><img src="logo.jpg"></a>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>Our Courses</h1>
+
+  </section>
+
+
+  <!--------------------course-------------->
+  <section class="course">
+    <h1>Courses We Offer</h1>
+    <p>We offer a wide range of courses which includes Piano, Volin, Guitar, Carntic Music, Flute, Veena, Trumpet, Sitar, Tabala, Drums, Jazz, Ukulele, Xylophone, Harp, Mandolin, Harmonica, Tuba, Bagpipe.</p>
+
+    <div class="row">
+      <div class="course-col">
+        <h3>Basic Level</h3>
+        <p>In this level you can learn all the basics of the particular instrument. After Completion of course certification will be provided.</p>
+      </div>
+      <div class="course-col">
+        <h3>Advanced Level</h3>
+        <p>In this level you can learn the advanced part of the instrument. After Completion of course certification will be provided.</p>
+      </div>
+
+  </section>
+
+<!-----------------Facilities----------->
+<section class="facilities">
+  <h1>Our Facilities</h1>
+  <p>We offer most of the facilities for the students which includes library, Good rehersal facility, music technology lab.</p>
+
+  <div class="row">
+    <div class="facilities-col">
+      <img src="music.jpg">
+        <h3>Music Library</h3>
+        <p> Here you can find any type of book related to music and can study them.</p>
+  </div>
+  <div class="facilities-col">
+    <img src="music-rehersal.jpg">
+      <h3>Music Rehersal</h3>
+      <p>You can practise with your band and can improve yourself.</p>
+  </div>
+  <div class="facilities-col">
+    <img src="music-technology.jpg.">
+      <h3>Music Technology</h3>
+      <p>We have a wide range of Technology related to music , which you can learn easily and quickly.</p>
+  </div>
+</section>
+
+
+
+<!-----------------Footer------------>
+<section class="footer">
+  <h4>About Us</h4>
+  <p>Our Institute has a successful history in music era. Our instructors are well experienced and they will guide our students in a <br> right and successful way. We have students from across the world and you can also see their fruitful testimonials.</p>
+  <div class="icons">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-linkedin"></i>
+      <i class="fa fa-instagram"></i>
+  </div>
+</section>
+
+
+
+
+<!---------------JavaScript for Toggle Menu----------------->
+<script>
+  var navLinks=document.getElementById("navLinks");
+  function showMenu(){
+    navLinks.style.right="0";
+  }
+  function hideMenu(){
+    navLinks.style.right="-200px";
+  }
+
+
+
+</script>
+</body>
+</html>
